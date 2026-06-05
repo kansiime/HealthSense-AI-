@@ -1,0 +1,1349 @@
+{
+	"info": {
+		"_postman_id": "3ba8c8cd-5346-44d3-9a2a-67521c754dd1",
+		"name": "regulate api - feyti",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "12439574"
+	},
+	"item": [
+		{
+			"name": "organisations",
+			"item": [
+				{
+					"name": "membership",
+					"item": [
+						{
+							"name": "create membership",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"user\": \"df03bd29-a3c2-47a7-9c98-dbb676eaa047\",\n    \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n    \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n    \"branch\": null\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://127.0.0.1:8000/api/v1/organisations/memberships/",
+									"protocol": "http",
+									"host": [
+										"127",
+										"0",
+										"0",
+										"1"
+									],
+									"port": "8000",
+									"path": [
+										"api",
+										"v1",
+										"organisations",
+										"memberships",
+										""
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "create membership",
+									"originalRequest": {
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n    \"user\": \"df03bd29-a3c2-47a7-9c98-dbb676eaa047\",\n    \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n    \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n    \"branch\": null\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "http://127.0.0.1:8000/api/v1/organisations/memberships/",
+											"protocol": "http",
+											"host": [
+												"127",
+												"0",
+												"0",
+												"1"
+											],
+											"port": "8000",
+											"path": [
+												"api",
+												"v1",
+												"organisations",
+												"memberships",
+												""
+											]
+										}
+									},
+									"status": "Created",
+									"code": 201,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Date",
+											"value": "Sun, 18 Aug 2024 20:33:33 GMT"
+										},
+										{
+											"key": "Server",
+											"value": "WSGIServer/0.2 CPython/3.11.7"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Vary",
+											"value": "Accept, origin, Cookie"
+										},
+										{
+											"key": "Allow",
+											"value": "GET, POST, HEAD, OPTIONS"
+										},
+										{
+											"key": "Content-Length",
+											"value": "161"
+										},
+										{
+											"key": "X-Frame-Options",
+											"value": "DENY"
+										},
+										{
+											"key": "X-Content-Type-Options",
+											"value": "nosniff"
+										},
+										{
+											"key": "Referrer-Policy",
+											"value": "same-origin"
+										},
+										{
+											"key": "Cross-Origin-Opener-Policy",
+											"value": "same-origin"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"user\": \"df03bd29-a3c2-47a7-9c98-dbb676eaa047\",\n    \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n    \"branch\": null,\n    \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\"\n}"
+								}
+							]
+						},
+						{
+							"name": "get memberships",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"user\": \"bef79dd1-9525-4272-9690-b9d4e9f7aa66\",\n    \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n    \"branch\": \"8a6298cf-4ecc-40bc-85d9-d7d5537c2d99\",\n    \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://127.0.0.1:8000/api/v1/organisations/memberships/",
+									"protocol": "http",
+									"host": [
+										"127",
+										"0",
+										"0",
+										"1"
+									],
+									"port": "8000",
+									"path": [
+										"api",
+										"v1",
+										"organisations",
+										"memberships",
+										""
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "create",
+									"originalRequest": {
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n    \"user\": \"bef79dd1-9525-4272-9690-b9d4e9f7aa66\",\n    \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n    \"branch\": \"8a6298cf-4ecc-40bc-85d9-d7d5537c2d99\",\n    \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\"\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "http://127.0.0.1:8000/api/v1/organisations/memberships/",
+											"protocol": "http",
+											"host": [
+												"127",
+												"0",
+												"0",
+												"1"
+											],
+											"port": "8000",
+											"path": [
+												"api",
+												"v1",
+												"organisations",
+												"memberships",
+												""
+											]
+										}
+									},
+									"status": "Created",
+									"code": 201,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Date",
+											"value": "Sun, 18 Aug 2024 19:16:40 GMT"
+										},
+										{
+											"key": "Server",
+											"value": "WSGIServer/0.2 CPython/3.11.7"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Vary",
+											"value": "Accept, origin, Cookie"
+										},
+										{
+											"key": "Allow",
+											"value": "GET, POST, HEAD, OPTIONS"
+										},
+										{
+											"key": "Content-Length",
+											"value": "195"
+										},
+										{
+											"key": "X-Frame-Options",
+											"value": "DENY"
+										},
+										{
+											"key": "X-Content-Type-Options",
+											"value": "nosniff"
+										},
+										{
+											"key": "Referrer-Policy",
+											"value": "same-origin"
+										},
+										{
+											"key": "Cross-Origin-Opener-Policy",
+											"value": "same-origin"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"user\": \"bef79dd1-9525-4272-9690-b9d4e9f7aa66\",\n    \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n    \"branch\": \"8a6298cf-4ecc-40bc-85d9-d7d5537c2d99\",\n    \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\"\n}"
+								}
+							]
+						},
+						{
+							"name": "membership details",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://127.0.0.1:8000/api/v1/organisations/memberships/",
+									"protocol": "http",
+									"host": [
+										"127",
+										"0",
+										"0",
+										"1"
+									],
+									"port": "8000",
+									"path": [
+										"api",
+										"v1",
+										"organisations",
+										"memberships",
+										""
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "invite",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzI1MzcyMjkwLCJpYXQiOjE3MjUyODU4OTAsImp0aSI6IjYzYWMzMzg2NzEwNjQwYjlhYmQ5OTY5NzY4NWQ2ZTQ2IiwidXNlcl9pZCI6ImRmMDNiZDI5LWEzYzItNDdhNy05Yzk4LWRiYjY3NmVhYTA0NyJ9.HN8P209XWXbT7u2T4tvfgOOATjls3VDSMroZs9_nmWY",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"emails\": [\n        \"difesa6725@avashost.com\"\n    ],\n    \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n    \"role\": \"e3d0f561-e98c-42ba-8482-f53659328a36\",\n    \"branch\": null,\n    \"frontend_url\": \"http://localhost:3000\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{PRODUCTION}}/organisations/memberships/invite/",
+									"host": [
+										"{{PRODUCTION}}"
+									],
+									"path": [
+										"organisations",
+										"memberships",
+										"invite",
+										""
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "invite",
+									"originalRequest": {
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n    \"emails\": [\n        \"email10@example.com\",\n        \"email8@example.com\"\n    ],\n    \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n    \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n    \"branch\": null,\n    \"frontend_url\": \"http://example.com\"\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "http://127.0.0.1:8000/api/v1/organisations/memberships/invite/",
+											"protocol": "http",
+											"host": [
+												"127",
+												"0",
+												"0",
+												"1"
+											],
+											"port": "8000",
+											"path": [
+												"api",
+												"v1",
+												"organisations",
+												"memberships",
+												"invite",
+												""
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Date",
+											"value": "Sun, 18 Aug 2024 21:53:52 GMT"
+										},
+										{
+											"key": "Server",
+											"value": "WSGIServer/0.2 CPython/3.11.7"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Vary",
+											"value": "Accept, origin, Cookie"
+										},
+										{
+											"key": "Allow",
+											"value": "POST, OPTIONS"
+										},
+										{
+											"key": "Content-Length",
+											"value": "33"
+										},
+										{
+											"key": "X-Frame-Options",
+											"value": "DENY"
+										},
+										{
+											"key": "X-Content-Type-Options",
+											"value": "nosniff"
+										},
+										{
+											"key": "Referrer-Policy",
+											"value": "same-origin"
+										},
+										{
+											"key": "Cross-Origin-Opener-Policy",
+											"value": "same-origin"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"message\": \"1 invitations sent.\"\n}"
+								}
+							]
+						},
+						{
+							"name": "accept-invite",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"membership\": \"\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://127.0.0.1:8000/api/v1/organisations/memberships/accept/",
+									"protocol": "http",
+									"host": [
+										"127",
+										"0",
+										"0",
+										"1"
+									],
+									"port": "8000",
+									"path": [
+										"api",
+										"v1",
+										"organisations",
+										"memberships",
+										"accept",
+										""
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "decline-invite",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"membership\":\"\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://127.0.0.1:8000/api/v1/organisations/memberships/decline/",
+									"protocol": "http",
+									"host": [
+										"127",
+										"0",
+										"0",
+										"1"
+									],
+									"port": "8000",
+									"path": [
+										"api",
+										"v1",
+										"organisations",
+										"memberships",
+										"decline",
+										""
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "branches",
+					"item": [
+						{
+							"name": "get branches",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://127.0.0.1:8000/api/v1/organisations/branches/",
+									"protocol": "http",
+									"host": [
+										"127",
+										"0",
+										"0",
+										"1"
+									],
+									"port": "8000",
+									"path": [
+										"api",
+										"v1",
+										"organisations",
+										"branches",
+										""
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "create branch",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"organization\":\"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n    \"name\": \"Tech Innovators Kenya\",\n    \"description\": \"Kenya office of Tech Innovators\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://127.0.0.1:8000/api/v1/organisations/branches/",
+									"protocol": "http",
+									"host": [
+										"127",
+										"0",
+										"0",
+										"1"
+									],
+									"port": "8000",
+									"path": [
+										"api",
+										"v1",
+										"organisations",
+										"branches",
+										""
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "get organisations",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzI0MTkxOTUyLCJpYXQiOjE3MjQxMDU1NTIsImp0aSI6IjUwNGY2Njk2ZDRiYjQ1YmNiMzI0MTVkNzI5NjE2OTFlIiwidXNlcl9pZCI6ImRmMDNiZDI5LWEzYzItNDdhNy05Yzk4LWRiYjY3NmVhYTA0NyJ9.5lEc1h2XkPYSDorYag3mbAXWSzEWAOtQDDP7k0NKaWU",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8000/api/v1/organisations/",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"v1",
+								"organisations",
+								""
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "get organisations",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://127.0.0.1:8000/api/v1/organisations/",
+									"protocol": "http",
+									"host": [
+										"127",
+										"0",
+										"0",
+										"1"
+									],
+									"port": "8000",
+									"path": [
+										"api",
+										"v1",
+										"organisations",
+										""
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Date",
+									"value": "Mon, 19 Aug 2024 01:14:19 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "WSGIServer/0.2 CPython/3.11.7"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Vary",
+									"value": "Accept, origin, Cookie"
+								},
+								{
+									"key": "Allow",
+									"value": "GET, POST, HEAD, OPTIONS"
+								},
+								{
+									"key": "Content-Length",
+									"value": "6830"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "DENY"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								}
+							],
+							"cookie": [],
+							"body": "[\n    {\n        \"id\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n        \"name\": \"Tech Innovators\",\n        \"description\": \"A non-profit organization focused on tech innovation\",\n        \"created_at\": \"2024-08-18T17:23:16.700078Z\",\n        \"branches\": [\n            {\n                \"id\": \"8a6298cf-4ecc-40bc-85d9-d7d5537c2d99\",\n                \"name\": \"Tech Innovators HQ\",\n                \"description\": \"Main office of Tech Innovators.\",\n                \"created_at\": \"2024-08-18T17:37:39.352866Z\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"memberships\": [\n                    {\n                        \"id\": \"9423308f-a3f5-43a0-bf2a-88f00ebb661f\",\n                        \"user\": \"bef79dd1-9525-4272-9690-b9d4e9f7aa66\",\n                        \"email\": \"default@example.com\",\n                        \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                        \"branch\": \"8a6298cf-4ecc-40bc-85d9-d7d5537c2d99\",\n                        \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n                        \"status\": \"invited\"\n                    }\n                ]\n            },\n            {\n                \"id\": \"9dab611d-cbea-4d63-8787-121faca2909d\",\n                \"name\": \"Tech Innovators Kampala\",\n                \"description\": \"Kampala office of Tech Innovators.\",\n                \"created_at\": \"2024-08-18T17:38:35.944937Z\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"memberships\": []\n            },\n            {\n                \"id\": \"e46f788b-9d57-4ad2-80fa-04b23e8e5bed\",\n                \"name\": \"Tech Innovators Kenya\",\n                \"description\": \"Kenya office of Tech Innovators\",\n                \"created_at\": \"2024-08-18T20:26:36.602160Z\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"memberships\": []\n            }\n        ],\n        \"memberships\": [\n            {\n                \"id\": \"9423308f-a3f5-43a0-bf2a-88f00ebb661f\",\n                \"user\": \"bef79dd1-9525-4272-9690-b9d4e9f7aa66\",\n                \"email\": \"default@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": \"8a6298cf-4ecc-40bc-85d9-d7d5537c2d99\",\n                \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"f8425d40-bcf3-42c2-bcb3-6e898aabfba9\",\n                \"user\": \"df03bd29-a3c2-47a7-9c98-dbb676eaa047\",\n                \"email\": \"default@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"8b9038d0-de15-44e4-916b-529ef2caf6f1\",\n                \"user\": null,\n                \"email\": \"email1@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": null,\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"ab5a304a-3f72-4e7b-9c28-6918ce2e8a03\",\n                \"user\": null,\n                \"email\": \"email2@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": null,\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"b1997b06-e82d-4e50-aa6f-a17d92bb05f6\",\n                \"user\": null,\n                \"email\": \"email3@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": null,\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"fcae5b03-1cdc-47a1-8cba-d9b58737121b\",\n                \"user\": null,\n                \"email\": \"email4@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": null,\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"1418fea1-6c4a-4641-9cea-e387f295cff4\",\n                \"user\": null,\n                \"email\": \"email5@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": null,\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"b247f90a-b11c-4360-9203-f0d29fe0e543\",\n                \"user\": null,\n                \"email\": \"email6@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": null,\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"6301e08c-016e-4ba3-a06c-8fd0bbbe12be\",\n                \"user\": null,\n                \"email\": \"email7@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": null,\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"3c292a3b-23dd-49a6-9436-6dc1b58a70c2\",\n                \"user\": null,\n                \"email\": \"email8@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": null,\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"1d94264e-37e7-4027-884e-9cfa7e83e74e\",\n                \"user\": null,\n                \"email\": \"email9@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": null,\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"1b570d97-e009-4a79-8272-f84a0ca2dbb5\",\n                \"user\": null,\n                \"email\": \"email10@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": null,\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"33c5e381-516c-4656-bedd-4b82cf5fd777\",\n                \"user\": null,\n                \"email\": \"email13@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"76627372-630c-40ef-bc36-5e35798327cd\",\n                \"user\": null,\n                \"email\": \"email14@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"89a6e114-152b-4015-abf0-c393e383c696\",\n                \"user\": null,\n                \"email\": \"email15@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"35355eb4-b618-4878-8cf4-b2476f11585d\",\n                \"user\": null,\n                \"email\": \"email16@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"ffc3b5f0-34ee-49ac-b69a-bdd5dcc0611b\",\n                \"user\": null,\n                \"email\": \"email17@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"e05301a1-3413-4201-a836-8acad1fe07bd\",\n                \"user\": null,\n                \"email\": \"email18@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"8c4b9408-b116-491d-a4fa-24733b339c32\",\n                \"user\": \"bef79dd1-9525-4272-9690-b9d4e9f7aa66\",\n                \"email\": \"email19@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n                \"status\": \"active\"\n            },\n            {\n                \"id\": \"b13c5bb5-6a47-4fe9-a229-4baa7c774f95\",\n                \"user\": \"bef79dd1-9525-4272-9690-b9d4e9f7aa66\",\n                \"email\": \"email20@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n                \"status\": \"active\"\n            },\n            {\n                \"id\": \"29e59bd7-492c-4043-af99-98340f73867c\",\n                \"user\": null,\n                \"email\": \"email22@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n                \"status\": \"invited\"\n            },\n            {\n                \"id\": \"08e8e833-c574-4fa5-99a4-962787fcca33\",\n                \"user\": \"bef79dd1-9525-4272-9690-b9d4e9f7aa66\",\n                \"email\": \"email21@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n                \"status\": \"active\"\n            },\n            {\n                \"id\": \"2d625897-9cc0-4c1e-bb21-7a8b0494535b\",\n                \"user\": \"bef79dd1-9525-4272-9690-b9d4e9f7aa66\",\n                \"email\": \"email24@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n                \"status\": \"active\"\n            },\n            {\n                \"id\": \"4f736bdc-05a6-4b59-ac2c-c7c706213de0\",\n                \"user\": \"bef79dd1-9525-4272-9690-b9d4e9f7aa66\",\n                \"email\": \"email23@example.com\",\n                \"organization\": \"e598f447-fce8-4901-bc25-1dfa8cf8b478\",\n                \"branch\": null,\n                \"role\": \"ef772fd8-1062-4b7a-bd46-ad8c62525d27\",\n                \"status\": \"declined\"\n            }\n        ]\n    },\n    {\n        \"id\": \"6d134484-2c7b-4302-9e4d-a030d8c5e069\",\n        \"name\": \"test organisation\",\n        \"description\": \"this is a test\",\n        \"created_at\": \"2024-08-18T17:05:01.051649Z\",\n        \"branches\": [\n            {\n                \"id\": \"43fb7a65-cfcd-4f8a-9c4a-f833af4970e5\",\n                \"name\": \"branch 1\",\n                \"description\": \"this is a test\",\n                \"created_at\": \"2024-08-18T17:07:01.668033Z\",\n                \"organization\": \"6d134484-2c7b-4302-9e4d-a030d8c5e069\",\n                \"memberships\": []\n            }\n        ],\n        \"memberships\": []\n    }\n]"
+						}
+					]
+				},
+				{
+					"name": "create organisation",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzI2MTMxMjc2LCJpYXQiOjE3MjYwNDQ4NzYsImp0aSI6ImM1OWRmYWVhNzViOTRlYTJhMDYyMDVjZTUzYWRhYjkyIiwidXNlcl9pZCI6IjFhZmU5ZDMyLWM1YmMtNDllYy04YzY4LWVkYzc0MTZlYjM1ZSJ9.PJ56dzW3kwz6c_9OjeWaE-N7CGyaWCFcArW5CW9pcLE",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"test 1 HQ\",\n    \"description\": \"Main office of test 2\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{LOCALHOST}}/organisations/",
+							"host": [
+								"{{LOCALHOST}}"
+							],
+							"path": [
+								"organisations",
+								""
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "create organisation",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"name\": \"test 1 HQ\",\n    \"description\": \"Main office of test 2\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{LOCALHOST}}/organisations/",
+									"host": [
+										"{{LOCALHOST}}"
+									],
+									"path": [
+										"organisations",
+										""
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Date",
+									"value": "Wed, 11 Sep 2024 09:11:18 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "WSGIServer/0.2 CPython/3.11.6"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Vary",
+									"value": "Accept, origin"
+								},
+								{
+									"key": "Allow",
+									"value": "GET, POST, HEAD, OPTIONS"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "DENY"
+								},
+								{
+									"key": "Content-Length",
+									"value": "651"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": \"bf9bf779-2d2e-4160-84ad-044a9d4d545c\",\n    \"name\": \"test 1 HQ\",\n    \"description\": \"Main office of test 2\",\n    \"created_at\": \"2024-09-11T09:11:13.116654Z\",\n    \"branches\": [],\n    \"memberships\": [\n        {\n            \"id\": \"361e62f1-bc79-45cd-8e56-dd76f496e2af\",\n            \"email\": \"sobecov525@janfab.com\",\n            \"status\": \"active\",\n            \"organization\": \"test 1 HQ\",\n            \"role\": {\n                \"name\": \"org_admin\",\n                \"permissions\": [\n                    {\n                        \"name\": \"Can view\",\n                        \"codename\": \"view\"\n                    },\n                    {\n                        \"name\": \"Can add\",\n                        \"codename\": \"add\"\n                    },\n                    {\n                        \"name\": \"Can change\",\n                        \"codename\": \"change\"\n                    },\n                    {\n                        \"name\": \"Can delete\",\n                        \"codename\": \"delete\"\n                    }\n                ]\n            },\n            \"created_at\": \"2024-09-11T09:11:16.734199Z\",\n            \"organization_description\": \"Main office of test 2\",\n            \"organization_id\": \"bf9bf779-2d2e-4160-84ad-044a9d4d545c\"\n        }\n    ]\n}"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "users",
+			"item": [
+				{
+					"name": "signup",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"sobecov525@janfab.com\",\n    \"password\": \"Test#123\",\n    \"phone_number\": \"256761457434\",\n    \"first_name\": \"yapedo\",\n    \"last_name\": \"barakal\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{LOCALHOST}}/users/signup/",
+							"host": [
+								"{{LOCALHOST}}"
+							],
+							"path": [
+								"users",
+								"signup",
+								""
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "signup",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"email\": \"sobecov525@janfab.com\",\n    \"password\": \"Test#123\",\n    \"phone_number\": \"256761457434\",\n    \"first_name\": \"yapedo\",\n    \"last_name\": \"barakal\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{LOCALHOST}}/users/signup/",
+									"host": [
+										"{{LOCALHOST}}"
+									],
+									"path": [
+										"users",
+										"signup",
+										""
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Date",
+									"value": "Wed, 11 Sep 2024 06:03:18 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "WSGIServer/0.2 CPython/3.11.6"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Vary",
+									"value": "Accept, origin"
+								},
+								{
+									"key": "Allow",
+									"value": "POST, OPTIONS"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "DENY"
+								},
+								{
+									"key": "Content-Length",
+									"value": "291"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"message\": \"User Created Successfully\",\n    \"data\": {\n        \"id\": \"47aef276-4ff3-48a3-a176-dd1f14ade2a5\",\n        \"email\": \"sobecov525@janfab.com\",\n        \"phone_number\": \"256761457434\",\n        \"first_name\": \"yapedo\",\n        \"last_name\": \"barakal\",\n        \"last_login\": null,\n        \"date_joined\": \"2024-09-11T06:03:17.677005Z\",\n        \"is_active\": true,\n        \"avatar\": null\n    }\n}"
+						}
+					]
+				},
+				{
+					"name": "login",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"sobecov525@janfab.com\",\n    \"password\": \"Test#123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{PRODUCTION}}/users/login/",
+							"host": [
+								"{{PRODUCTION}}"
+							],
+							"path": [
+								"users",
+								"login",
+								""
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "login example",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"email\": \"johndoe@gmail.com\",\n    \"password\": \"Bahati#123\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://127.0.0.1:8000/api/v1/users/login/",
+									"protocol": "http",
+									"host": [
+										"127",
+										"0",
+										"0",
+										"1"
+									],
+									"port": "8000",
+									"path": [
+										"api",
+										"v1",
+										"users",
+										"login",
+										""
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Date",
+									"value": "Mon, 19 Aug 2024 00:11:14 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "WSGIServer/0.2 CPython/3.11.7"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Vary",
+									"value": "Accept, origin, Cookie"
+								},
+								{
+									"key": "Allow",
+									"value": "GET, POST, HEAD, OPTIONS"
+								},
+								{
+									"key": "Content-Length",
+									"value": "922"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "DENY"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Set-Cookie",
+									"value": "csrftoken=JDdMlwQ39zyUtOMcNDNLzxkUP32rQmSv; expires=Mon, 18 Aug 2025 00:11:13 GMT; Max-Age=31449600; Path=/; SameSite=Lax"
+								},
+								{
+									"key": "Set-Cookie",
+									"value": "sessionid=q6w2b2i2jwrh97a2gye58i70nryu4bpx; expires=Mon, 02 Sep 2024 00:11:13 GMT; HttpOnly; Max-Age=1209600; Path=/; SameSite=Lax"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"message\": \"Login Successfull\",\n    \"tokens\": {\n        \"access\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzI0MTEyNjczLCJpYXQiOjE3MjQwMjYyNzMsImp0aSI6IjU5YjMwNzI5Y2YyODQ2MzVhNmRlZmFmNmNjZDAzZGFiIiwidXNlcl9pZCI6ImRmMDNiZDI5LWEzYzItNDdhNy05Yzk4LWRiYjY3NmVhYTA0NyJ9.1J1rxJ-I3MJaYjx--_mTKFClo9_EP2t9IUk23c5-Dg4\",\n        \"refresh\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTcyNDYzMTA3MywiaWF0IjoxNzI0MDI2MjczLCJqdGkiOiJlOWVhM2M3ZTI2MmY0ZWZiODJhZGUyODM2YjdlMTVhYiIsInVzZXJfaWQiOiJkZjAzYmQyOS1hM2MyLTQ3YTctOWM5OC1kYmI2NzZlYWEwNDcifQ.-1FJoZrnVXmtx66865RrP3amp_g7E-vXU3KDP0S0Zo0\",\n        \"expiresIn\": 1724026293.388867\n    },\n    \"user\": {\n        \"email\": \"johndoe@gmail.com\",\n        \"id\": \"df03bd29-a3c2-47a7-9c98-dbb676eaa047\",\n        \"phone_number\": \"256761457994\",\n        \"username\": null,\n        \"last_login\": \"2024-08-19T00:11:13.077608Z\",\n        \"date_joined\": \"2024-08-18T20:14:22.636897Z\",\n        \"first_name\": \"John\",\n        \"last_name\": \"Doe\",\n        \"is_active\": true\n    }\n}"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "regulations",
+			"item": [
+				{
+					"name": "create from manual input",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzI2MTM3NDA1LCJpYXQiOjE3MjYwNTEwMDUsImp0aSI6IjU3ZmU4ZTg5OTc3MzQ3OWI4NjkyNWUzZDcxMWYwZmRlIiwidXNlcl9pZCI6IjFhZmU5ZDMyLWM1YmMtNDllYy04YzY4LWVkYzc0MTZlYjM1ZSJ9.184IL8Za9Hox_QDC7fKteHrJ6ddezfu9BN1h3-cXR3M",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"title\": \"New Regulation\",\n  \"description\": \"Detailed description of the new regulation.\",\n  \"url\": \"\",\n  \"status\": \"pending\",\n  \"organization\": \"bf9bf779-2d2e-4160-84ad-044a9d4d545c\",\n  \"requirements\": [\n    {\n      \"title\": \"Requirement 1 Title\"\n    },\n    {\n      \"title\": \"Requirement 2 Title\"\n    }\n  ]\n}\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{LOCALHOST}}/regulations/create-from-manual-input/",
+							"host": [
+								"{{LOCALHOST}}"
+							],
+							"path": [
+								"regulations",
+								"create-from-manual-input",
+								""
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "create from manual input",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"title\": \"New Regulation\",\n  \"description\": \"Detailed description of the new regulation.\",\n  \"url\": \"\",\n  \"status\": \"pending\",\n  \"organization\": \"bf9bf779-2d2e-4160-84ad-044a9d4d545c\",\n  \"requirements\": [\n    {\n      \"title\": \"Requirement 1 Title\"\n    },\n    {\n      \"title\": \"Requirement 2 Title\"\n    }\n  ]\n}\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{LOCALHOST}}/regulations/create-from-manual-input/",
+									"host": [
+										"{{LOCALHOST}}"
+									],
+									"path": [
+										"regulations",
+										"create-from-manual-input",
+										""
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Date",
+									"value": "Wed, 11 Sep 2024 10:39:03 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "WSGIServer/0.2 CPython/3.11.6"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Vary",
+									"value": "Accept, origin"
+								},
+								{
+									"key": "Allow",
+									"value": "POST, OPTIONS"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "DENY"
+								},
+								{
+									"key": "Content-Length",
+									"value": "618"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": \"9000c17a-8f7d-4c21-a2d9-6e9eec6f88ec\",\n    \"title\": \"New Regulation\",\n    \"description\": \"Detailed description of the new regulation.\",\n    \"url\": \"\",\n    \"status\": \"pending\",\n    \"organization\": \"bf9bf779-2d2e-4160-84ad-044a9d4d545c\",\n    \"requirements\": [\n        {\n            \"id\": \"aa6fc875-e249-4b27-bc3a-c1f7c12a7526\",\n            \"title\": \"Requirement 1 Title\",\n            \"url\": null,\n            \"updated_at\": \"2024-09-11T10:39:02.182478Z\",\n            \"created_at\": \"2024-09-11T10:39:02.182535Z\"\n        },\n        {\n            \"id\": \"156d629e-df76-4fd1-9103-62217a915aeb\",\n            \"title\": \"Requirement 2 Title\",\n            \"url\": null,\n            \"updated_at\": \"2024-09-11T10:39:02.507060Z\",\n            \"created_at\": \"2024-09-11T10:39:02.507120Z\"\n        }\n    ],\n    \"created_at\": \"2024-09-11T10:39:01.894565Z\"\n}"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "regulation requirements",
+			"item": [
+				{
+					"name": "update regulation requirements",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzI2OTA3NjAxLCJpYXQiOjE3MjY4MjEyMDEsImp0aSI6ImZmZmI1NzY4ZTJmYzQxMTdiMTc5Njg4NWRkZDEwNjkyIiwidXNlcl9pZCI6IjFhZmU5ZDMyLWM1YmMtNDllYy04YzY4LWVkYzc0MTZlYjM1ZSJ9.xfkPeVG9DJzWX7FdxE77MB1W06b0lqY68NSpxuKRt6k",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"url\": \"https://example.com/updated-requirement\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8000/api/v1/regulation-requirements/99d0a1b3-91d9-4948-b652-a7cd03e83866/",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"v1",
+								"regulation-requirements",
+								"99d0a1b3-91d9-4948-b652-a7cd03e83866",
+								""
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "update regulation requirements",
+							"originalRequest": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"url\": \"https://example.com/updated-requirement\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://127.0.0.1:8000/api/v1/regulation-requirements/99d0a1b3-91d9-4948-b652-a7cd03e83866/",
+									"protocol": "http",
+									"host": [
+										"127",
+										"0",
+										"0",
+										"1"
+									],
+									"port": "8000",
+									"path": [
+										"api",
+										"v1",
+										"regulation-requirements",
+										"99d0a1b3-91d9-4948-b652-a7cd03e83866",
+										""
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Date",
+									"value": "Fri, 20 Sep 2024 08:47:56 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "WSGIServer/0.2 CPython/3.11.6"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Vary",
+									"value": "Accept, origin"
+								},
+								{
+									"key": "Allow",
+									"value": "GET, PUT, HEAD, OPTIONS"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "DENY"
+								},
+								{
+									"key": "Content-Length",
+									"value": "215"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": \"99d0a1b3-91d9-4948-b652-a7cd03e83866\",\n    \"title\": \"Updated Requirement Title\",\n    \"url\": \"https://example.com/updated-requirement\",\n    \"updated_at\": \"2024-09-19T08:13:46.604180Z\",\n    \"created_at\": \"2024-09-19T08:13:46.604200Z\"\n}"
+						}
+					]
+				},
+				{
+					"name": "get regulation requirement by id",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzI2OTA3NjAxLCJpYXQiOjE3MjY4MjEyMDEsImp0aSI6ImZmZmI1NzY4ZTJmYzQxMTdiMTc5Njg4NWRkZDEwNjkyIiwidXNlcl9pZCI6IjFhZmU5ZDMyLWM1YmMtNDllYy04YzY4LWVkYzc0MTZlYjM1ZSJ9.xfkPeVG9DJzWX7FdxE77MB1W06b0lqY68NSpxuKRt6k",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8000/api/v1/regulation-requirements/99d0a1b3-91d9-4948-b652-a7cd03e83866/",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"v1",
+								"regulation-requirements",
+								"99d0a1b3-91d9-4948-b652-a7cd03e83866",
+								""
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "get regulation requirement by id",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://127.0.0.1:8000/api/v1/regulation-requirements/99d0a1b3-91d9-4948-b652-a7cd03e83866/",
+									"protocol": "http",
+									"host": [
+										"127",
+										"0",
+										"0",
+										"1"
+									],
+									"port": "8000",
+									"path": [
+										"api",
+										"v1",
+										"regulation-requirements",
+										"99d0a1b3-91d9-4948-b652-a7cd03e83866",
+										""
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Date",
+									"value": "Fri, 20 Sep 2024 08:33:45 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "WSGIServer/0.2 CPython/3.11.6"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Vary",
+									"value": "Accept, origin"
+								},
+								{
+									"key": "Allow",
+									"value": "GET, PUT, HEAD, OPTIONS"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "DENY"
+								},
+								{
+									"key": "Content-Length",
+									"value": "193"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": \"99d0a1b3-91d9-4948-b652-a7cd03e83866\",\n    \"title\": \"Employ a licensed pharmacist to oversee \",\n    \"url\": null,\n    \"updated_at\": \"2024-09-19T08:13:46.604180Z\",\n    \"created_at\": \"2024-09-19T08:13:46.604200Z\"\n}"
+						}
+					]
+				}
+			]
+		}
+	]
+}

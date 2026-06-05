@@ -1,0 +1,109 @@
+{
+	"info": {
+		"_postman_id": "bb2a1eb0-fb6a-4831-9bf2-8c2a75d5d640",
+		"name": "emailer-service",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "12439574"
+	},
+	"item": [
+		{
+			"name": "send email",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"from\": \"sender@example.com\",\n    \"to\": \"mukisabahati@gmail.com\",\n    \"subject\": \"Test Email\",\n    \"text\": \"This is a test email.\",\n    \"html\": \"<p>This is a test email.</p>\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://feyti-emailer.onrender.com/api/v1/send-email",
+					"protocol": "https",
+					"host": [
+						"feyti-emailer",
+						"onrender",
+						"com"
+					],
+					"path": [
+						"api",
+						"v1",
+						"send-email"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "success",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"from\": \"sender@example.com\",\n    \"to\": \"mukisabahati@gmail.com\",\n    \"subject\": \"Test Email\",\n    \"text\": \"This is a test email.\",\n    \"html\": \"<p>This is a test email.</p>\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:9000/api/v1/send-email",
+							"host": [
+								"localhost"
+							],
+							"port": "9000",
+							"path": [
+								"api",
+								"v1",
+								"send-email"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "78"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"4e-MrZ9af8YbeQYKEs/9iOztk6OtIc\""
+						},
+						{
+							"key": "Date",
+							"value": "Mon, 02 Sep 2024 13:45:07 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"success\": true,\n    \"message\": \"Email sent successfully to mukisabahati@gmail.com\"\n}"
+				}
+			]
+		}
+	]
+}

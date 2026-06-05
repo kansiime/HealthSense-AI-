@@ -1,0 +1,480 @@
+{
+	"info": {
+		"_postman_id": "ed7302f2-3cfa-4fe0-a534-6ad18366d43a",
+		"name": "Feyti OCR",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "12439574"
+	},
+	"item": [
+		{
+			"name": "Health Check",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Health Check",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8000/",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "date",
+							"value": "Tue, 17 Sep 2024 09:11:38 GMT"
+						},
+						{
+							"key": "server",
+							"value": "uvicorn"
+						},
+						{
+							"key": "content-length",
+							"value": "34"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Weclome to Feyti OCR\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Extract from image file",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/Users/bahati/Downloads/GUNCSVdWAAAOlIv.jpeg"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/v1/extract-image-content/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"v1",
+						"extract-image-content",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Extract from image file",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/Users/bahati/Downloads/GUNCSVdWAAAOlIv.jpeg"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8000/api/v1/extract",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"v1",
+								"extract"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "date",
+							"value": "Tue, 17 Sep 2024 09:18:47 GMT"
+						},
+						{
+							"key": "server",
+							"value": "uvicorn"
+						},
+						{
+							"key": "content-length",
+							"value": "430"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"success\": true,\n    \"data\": {\n        \"message\": \"Content extracted successfully\",\n        \"filename\": \"GUNCSVdWAAAOlIv.jpeg\",\n        \"file_type\": \"Image\",\n        \"extracted_content\": \"The image is about minimizing adverse drug reactions. It states that adverse drug reactions can range from mild side effects to severe, life-threatening conditions. Pharmacovigilance helps identify and minimize these risks. The hashtag #UnderstandingPharmacovigilance is also included.\"\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "Extract from document file",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/Users/bahati/Documents/Feyti/company-ltd-by-shares.pdf"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/v1/extract-pdf-content/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"v1",
+						"extract-pdf-content",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Extract from document file",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/Users/bahati/Documents/Feyti/company-ltd-by-shares.pdf"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8000/api/v1/extract-pdf-content/",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"v1",
+								"extract-pdf-content",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "date",
+							"value": "Tue, 17 Sep 2024 10:33:07 GMT"
+						},
+						{
+							"key": "server",
+							"value": "uvicorn"
+						},
+						{
+							"key": "content-length",
+							"value": "2646"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"success\": true,\n    \"data\": {\n        \"message\": \"File uploaded successfully\",\n        \"filename\": \"company-ltd-by-shares.pdf\",\n        \"file_type\": \"pdf\",\n        \"text\": \"THE REPUBLIC OF UGANDA  \\nTHE COMPANIES ACT NO. 1  OF 2012  \\nMEMORANDUM AND ARTICLES OF ASSOCIATION  OF A COMPANY \\nLIMITED BY SHARES  \\n \\nMEMORANDUM OF ASSOCIATION OF……… …………………… ………. LIMITED.  \\n1. The name of the  company is “…………………………………………………… ……… ..” \\n2. The registered office of  the company will be situated in Uganda.  \\n3. The objects for which the company is established are  ………………………… ...…… …. \\n….……… ……… ………………………………………………………………………… ...\\n…………………………………………………………………………… , and of the doing \\nall such other things as are incidental or conducive to the attainment of those objects.  \\n4. The liability of the members is limited.  \\n5. The share capital of the company is ………………………….. ( Insert  the amount of share \\ncapital ) divided int o…………………….shares of ………………………… shillings each.  \\n \\nWE, the several persons whose names a nd addresses are subscribed, desire to be formed into \\na company, under thi s memorandum of association and we respectively agree to take the \\nnumber of shares in the capital of the company set opposite our respective names . \\nNames, postal addresses and \\noccupat ions of subscribers  Number of shares taken by \\neach subscriber  Signature \\nsubscribers  Of \\n1.    \\n2.    \\n3.    \\n4.    \\nTotal shares taken     \\n \\nDated ……………… day of ……………… …….. ......., 20…… …..…... \\n \\nWitness to the above signatures ………………………………………….  \\n \\nARTICLES O F ASSOCIATION ………… ……………………… ……………...LIMITED.  \\n Adopt table A  Part II of Companies Act 2012  \\n Adopt table A  Part II of Companies Act 2012 with modification ( Attach the \\nmodification1) \\n \\nWE, the several persons whose names and addresses are subscribed, desire to be fo rmed into \\na company, under this Articles of association.  \\nNames, postal addresses and occupations of subscribers  Signature of subscribers  \\n  \\n  \\n  \\n  \\n \\nDated ……………… day of ……………….., 20…………  \\n \\nWitness to the above signatures …………………………………………… …………………. \\n                                                      \\n1 Recommended , not more than 2 pages  \"\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "extract regulation requirements",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/Users/bahati/Documents/Feyti/USFDA_eCTDv4_0_CTOC_v1.pdf"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/api/v1/extract-regulation-requirements/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"v1",
+						"extract-regulation-requirements",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "extract regulation requirements",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/Users/bahati/Documents/Feyti/USFDA_eCTDv4_0_CTOC_v1.pdf"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8080/api/v1/extract-regulation-requirements/",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"v1",
+								"extract-regulation-requirements",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "date",
+							"value": "Tue, 17 Sep 2024 11:24:46 GMT"
+						},
+						{
+							"key": "server",
+							"value": "uvicorn"
+						},
+						{
+							"key": "content-length",
+							"value": "491"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"success\": true,\n    \"data\": {\n        \"message\": \"Regulatory requirements extracted successfully\",\n        \"filename\": \"USFDA_eCTDv4_0_CTOC_v1.pdf\",\n        \"file_type\": \"pdf\",\n        \"requirements\": \"```json\\n[\\n\\\"Form Type (R)\\\",\\n\\\"promotional- material- audience -type (R)\\\",\\n\\\"promotional- material-doc-type (R)\\\",\\n\\\"promotional- material- type (R)\\\",\\n\\\"material-id (R)\\\",\\n\\\"indication (R)\\\",\\n\\\"study id_study title (R)\\\",\\n\\\"document type (R)\\\",\\n\\\"species (R)\\\",\\n\\\"route of admin (R)\\\",\\n\\\"type of control (R)\\\"\\n]\\n```\"\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "Analyse document",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "pdf_link",
+							"value": "https://firebasestorage.googleapis.com/v0/b/feytimedicalgroup.appspot.com/o/regulationDocuments%2Fsetting%20up%20a%20pharmacy.pdf%20%20%20%20%20%20%203cea4601-9719-4ef8-8be5-6ef37895ab3a?alt=media&token=dbb31c7e-bcac-4742-bcca-ce44ad4ed44c",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "is_file_link",
+							"value": "false",
+							"type": "text"
+						},
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/Users/bahati/Downloads/setting up a pharmacy.pdf"
+						},
+						{
+							"key": "reference",
+							"value": "Obtain a license to operate a pharmacy",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/api/v1/analyse-document-content/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"v1",
+						"analyse-document-content",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Analyse document",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "pdf_link",
+									"value": "https://firebasestorage.googleapis.com/v0/b/feytimedicalgroup.appspot.com/o/regulationDocuments%2Fsetting%20up%20a%20pharmacy.pdf%20%20%20%20%20%20%203cea4601-9719-4ef8-8be5-6ef37895ab3a?alt=media&token=dbb31c7e-bcac-4742-bcca-ce44ad4ed44c",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "is_file_link",
+									"value": "false",
+									"type": "text"
+								},
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/Users/bahati/Downloads/setting up a pharmacy.pdf"
+								},
+								{
+									"key": "reference",
+									"value": "Obtain a license to operate a pharmacy",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8080/api/v1/analyse-document-content/",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"v1",
+								"analyse-document-content",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "date",
+							"value": "Fri, 20 Sep 2024 08:28:10 GMT"
+						},
+						{
+							"key": "server",
+							"value": "uvicorn"
+						},
+						{
+							"key": "content-length",
+							"value": "632"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"success\": true,\n    \"data\": {\n        \"message\": \"Regulatory report generated successfully\",\n        \"filename\": \"setting up a pharmacy.pdf\",\n        \"file_type\": \"pdf\",\n        \"report\": \"## Regulatory Compliance Report\\n\\n**Document:** [Document Title]\\n\\n**Reference:** Requirements for Setting Up a Pharmacy\\n\\n**Requirement:** Obtain a license to operate a pharmacy.\\n\\n**Summary:**\\n\\nThe document addresses the requirement to obtain a pharmacy license. It explicitly mentions the need to secure a license from the local pharmacy board or regulatory authority. \\n\\n**Score:** 100%\\n\\n**Requirements Met:**\\n\\n* **Fully Met:** Obtain a license to operate a pharmacy. \\n\"\n    }\n}"
+				}
+			]
+		}
+	]
+}
